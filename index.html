@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MHC - Servicios de Software</title>
+  <meta name="description" content="MHC - Empresa de desarrollo de software, bases de datos, Scrum, ciberseguridad y drivers. CEO: Matias Edu Huacause Calderón. Santiago de Surco." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0f62fe;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Arial;line-height:1.5;margin:0;color:#111;background:#f7f9fc}
+    header{background:linear-gradient(90deg,rgba(15,98,254,0.95),rgba(6,182,212,0.9));color:white;padding:40px 20px}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:800}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:8px 0 0;color:rgba(255,255,255,0.9)}
+    nav{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 12px;border-radius:8px;background:rgba(255,255,255,0.06)}
+    main{padding:30px 20px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    h2{margin-top:0}
+    ul.services{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    ul.services li{background:#f3f6fb;padding:10px;border-radius:8px;font-weight:600;color:#0b1220}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    .contact .phone{font-weight:700;font-size:16px;color:var(--accent)}
+    .hero-image{width:100%;border-radius:10px;display:block;object-fit:cover}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:14px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr}nav{justify-content:flex-start;overflow:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">MHC</div>
+        <div>
+          <h1>MHC - Ingeniería de Software</h1>
+          <p class="lead">Soluciones en programación, bases de datos, Scrum, ciberseguridad y drivers.</p>
+        </div>
+      </div>
+      <nav aria-label="navegacion principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <div>
+        <div class="card" id="servicios">
+          <h2>Qué hacemos</h2>
+          <p>En <strong>MHC</strong> ofrecemos servicios profesionales y personalizados en:</p>
+          <ul class="services">
+            <li>Desarrollo de software a medida</li>
+            <li>Bases de datos & diseño de esquemas</li>
+            <li>Metodologías Scrum / Agile</li>
+            <li>Ciberseguridad & auditorías</li>
+            <li>Desarrollo de drivers</li>
+            <li>Soporte y mantenimiento</li>
+          </ul>
+
+          <h3 style="margin-top:18px">Proyectos recientes</h3>
+          <p>Implementación de microservicios, migraciones a la nube y pruebas de penetración (pentesting) para clientes en Lima.</p>
+
+          <h3 style="margin-top:18px">Por qué elegirnos</h3>
+          <ul>
+            <li>Experiencia técnica y enfoque práctico.</li>
+            <li>Comunicación clara y entregas regulares con Scrum.</li>
+            <li>Compromiso con la seguridad y la calidad.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="equipo" style="margin-top:18px">
+          <h2>Equipo y liderazgo</h2>
+          <p><strong>Matias Edu Huacause Calderón</strong><br />Ingeniero dedicado en Software — CEO.</p>
+          <p>Matias lidera los proyectos con foco en buenas prácticas de desarrollo, seguridad y entrega ágil.</p>
+
+          <img class="hero-image" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=60" alt="Equipo trabajando en software">
+        </div>
+      </div>
+
+      <aside>
+        <div class="card contact" id="contacto">
+          <h2>Contacto</h2>
+          <p class="muted">Ubicación</p>
+          <p>Santiago de Surco, Lima</p>
+
+          <p class="muted">Horario de atención</p>
+          <p>Lunes a Sábado — 11:00 AM a 7:00 PM</p>
+
+          <p class="muted">Teléfonos</p>
+          <p class="phone">987 243 534</p>
+          <p class="phone">970 452 210</p>
+
+          <h3 style="margin-top:12px">Solicita una consulta</h3>
+          <p>Escríbenos para describir tu proyecto y agendar una reunión.</p>
+
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <a href="tel:+51987243534" style="text-decoration:none;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,#e6f0ff,#fff);border:1px solid #dcecff">Llamar</a>
+            <a href="mailto:contacto@mhc.example" style="text-decoration:none;padding:8px 12px;border-radius:8px;background:#0f62fe;color:white">Email</a>
+          </div>
+
+          <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+            <strong>Nota:</strong> Esta página es una presentación; para contratar o solicitar servicio, contacta por teléfono o correo.
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px;text-align:center">
+          <h3>Mapa (referencia)</h3>
+          <p style="font-size:13px;color:var(--muted)">Santiago de Surco — Lima</p>
+          <img class="hero-image" src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1200&q=60" alt="Mapa referencia">
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © MHC — Matias Edu Huacause Calderón — Atención: Lunes a Sábado 11:00–19:00 — Tel: 987 243 534 / 970 452 210
+    </div>
+  </footer>
+</body>
+</html>
